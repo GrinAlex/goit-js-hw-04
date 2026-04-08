@@ -1,7 +1,8 @@
 function isEnoughCapacity(products, containerSize) {
   let totalCapacity = 0;
-  const prosuctValues = Object.values(products);
-  for (const value in prosuctValues) {
+  const productValues = Object.values(products);
+
+  for (const value of productValues) {
     totalCapacity += value;
   }
   return containerSize >= totalCapacity;
